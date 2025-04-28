@@ -3,6 +3,7 @@ Welcome to the HPEproliantGen8GruubUSBFIX wiki!
 ![Screenshot 2025-04-28 115944](https://github.com/user-attachments/assets/babfbc49-7f52-4d4f-9379-6c4a7e23b994)
 ![Screenshot 2025-04-28 120027](https://github.com/user-attachments/assets/73ef5c32-d209-4322-ad0f-ac5962f30ee8)
 ![Screenshot 2025-04-28 120107](https://github.com/user-attachments/assets/7d6f63cd-1311-4b0d-8484-c1b44b25958b)
+Auf der THOSIBA Q300 liegt mein Debian
 ![Screenshot 2025-04-28 120119](https://github.com/user-attachments/assets/5b0838fe-f08c-475f-8a2e-6b4a9326ca6a)
 ![Screenshot 2025-04-28 120136](https://github.com/user-attachments/assets/56bb08b7-3478-4816-9825-1c5ad9f86558)
 ![Screenshot 2025-04-28 120145](https://github.com/user-attachments/assets/94775d5d-0afc-42ae-b55d-46859c450dd6)
